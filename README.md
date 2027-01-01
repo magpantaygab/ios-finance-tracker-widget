@@ -1,4 +1,4 @@
-#### Money Widget
+### Money Widget
 
 An iPhone widget for logging what you spend and earn. Every entry goes into your own Google Sheet, which updates your wallet balances and monthly totals by itself.
 
